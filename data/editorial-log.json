@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-30T20:12:12.392Z",
+    "action": "fetch-news",
+    "note": "16 rascunho(s) criado(s). Publicação automática permanece bloqueada."
+  },
+  {
     "date": "2026-12-29T17:04:42.450Z",
     "action": "fetch-news",
     "note": "13 rascunho(s) criado(s). Publicação automática permanece bloqueada."
@@ -493,10 +498,5 @@
     "date": "2026-09-21T15:50:53.144Z",
     "action": "fetch-news",
     "note": "16 rascunho(s) criado(s). Publicação automática permanece bloqueada."
-  },
-  {
-    "date": "2026-09-20T13:32:48.881Z",
-    "action": "fetch-news",
-    "note": "14 rascunho(s) criado(s). Publicação automática permanece bloqueada."
   }
 ]
